@@ -8,7 +8,7 @@ public class app  {
 		System.out.println("增加二手商品打折功能v3");
         System.out.println("feature:love");
         System.out.println("i love you");
-		System.out.println("A);
+		System.out.println("A");
 		
     }
 }
