@@ -4,5 +4,6 @@ public class app  {
         System.out.println("每天签到，抢红包");//原项目新增加的功能
         System.out.println("电子商城留言功能");
 		System.out.println("增加二手商品打折功能v2");
+		System.out.println("远端main分支增加的功能：添加视频号");
     }
 }
