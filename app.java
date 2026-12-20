@@ -10,6 +10,7 @@ public class app  {
         System.out.println("i love you");
 		System.out.println("A");
 		System.out.println("C");  
+		System.out.println("remote"); 
 		
     }
 }
