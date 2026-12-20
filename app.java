@@ -7,5 +7,6 @@ public class app  {
 		System.out.println("远端main分支增加的功能：添加视频号");
 		System.out.println("增加二手商品打折功能v3");
         System.out.println("feature:love");
+        System.out.println("i love you");
     }
 }
