@@ -13,6 +13,6 @@ public class app  {
 		System.out.println("remote"); 
 		System.out.println("AA"); 	
 		System.out.println("1"); 	
-		
+		System.out.println("远程"); 		
     }
 }
