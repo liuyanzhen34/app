@@ -19,5 +19,7 @@ public class app  {
 
 		System.out.println("jin");
 		System.out.println("qianer");
+		System.out.println("tingting");
+
 	}
 }
