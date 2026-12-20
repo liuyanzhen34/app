@@ -12,6 +12,7 @@ public class app  {
 		System.out.println("C");  
 		System.out.println("remote"); 
 		System.out.println("AA"); 	
+		System.out.println("1"); 	
 		
     }
 }
