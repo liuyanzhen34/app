@@ -18,5 +18,6 @@ public class app  {
 		System.out.println("yuan");
 
 		System.out.println("jin");
+		System.out.println("qianer");
 	}
 }
