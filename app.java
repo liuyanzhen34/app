@@ -9,6 +9,7 @@ public class app  {
         System.out.println("feature:love");
         System.out.println("i love you");
 		System.out.println("A");
+		System.out.println("C");  
 		
     }
 }
